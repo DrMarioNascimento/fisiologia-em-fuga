@@ -28,7 +28,7 @@ export default function App() {
           </Routes>
         </div>
         <footer className="px-4 py-3 text-center text-[11px] leading-relaxed text-stone-400">
-          Simuladores interativos utilizados nas disciplinas de Fisiologia Humana do Prof. Dr. Mário César Nascimento ©
+          © Prof. Mário César Nascimento, PhD · Fisiologia Interativa
           <br />
           <a href="https://www.drmarionascimento.com.br/" className="inline-block py-2 text-stone-300 underline-offset-4 hover:underline">← Universo do Prof. Mário</a>
         </footer>
