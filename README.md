@@ -1,5 +1,11 @@
 # Fisiologia em Fuga
 
+## Identidade editorial — 14/12/2026
+
+**Assinatura institucional:** © Prof. Mário César Nascimento, PhD · Fisiologia Interativa. Nos jogos expressamente vinculados ao **Universo MOSAICO**, acrescenta-se a identidade **Studio Dragon Games · Universo MOSAICO · Criação e Desenvolvimento**, mantendo a identificação disciplinar e a autoria específica de cada obra. O selo não se aplica automaticamente a outros simuladores ou jogos.
+
+As titularidades, autorizações, restrições, referências e créditos existentes permanecem inalterados.
+
 ## Acesso público — 25 de outubro de 2026
 
 **Testes abertos, sem login Google, sem senha e sem cadastro.** As salas de escape são divididas em **Educação Física (EF)** e **Fisioterapia**, com roteiros próprios, sem misturar os cursos. [Percursos de Fisiologia](https://fisiologia-em-fuga.drmarionascimento.com.br/percursos/) atende **ambos os cursos** com seleção de unidades e temas.
