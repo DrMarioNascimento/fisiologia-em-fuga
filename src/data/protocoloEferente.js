@@ -42,11 +42,11 @@ const ef = {
     { tipo: "verdadeiro", pergunta: "O osteoclasto reabsorve matriz e libera Ca²⁺; o PTH favorece essa via quando a calcemia cai.", correta: true, dica: "Separe quem quebra de quem constrói o osso.", explicacao: "PTH aumenta a reabsorção óssea mediada por osteoclastos." }
   ],
   cardiovascular: [
-    { tipo: "multipla", pergunta: "A relação que melhor descreve a pressão arterial média é:", opcoes: ["PAM ≈ DC × RPT", "PAM = SV ÷ FC", "PAM = VO₂ × Hb", "PAM = retorno − ventilação"], correta: 0, dica: "Fluxo vezes resistência.", explicacao: "PAM resulta, de forma simplificada, de DC × RPT." },
+    { tipo: "multipla", pergunta: "A relação que melhor descreve a pressão arterial média é:", opcoes: ["PAM ≈ DC × RPT", "PAM = VS × FC", "PAM = VO₂ × Hb", "PAM = retorno − ventilação"], correta: 0, dica: "Fluxo vezes resistência.", explicacao: "PAM resulta, de forma simplificada, de DC × RPT." },
     { tipo: "verdadeiro", pergunta: "Pela lei de Poiseuille, reduzir o raio arteriolar aumenta muito a resistência ao fluxo.", correta: true, dica: "O raio entra elevado a uma potência.", explicacao: "Resistência varia com o inverso da quarta potência do raio." }
   ],
   respiratorio: [
-    { tipo: "multipla", pergunta: "Para o ar entrar nos alvéolos, a pressão alveolar precisa ficar:", opcoes: ["Menor que a atmosférica", "Maior que a atmosférica", "Igual à pressão arterial", "Igual à pressão oncotica"], correta: 0, dica: "O fluxo vai do maior para o menor potencial de pressão.", explicacao: "A expansão torácica deixa a pressão alveolar subatmosférica." },
+    { tipo: "multipla", pergunta: "Para o ar entrar nos alvéolos, a pressão alveolar precisa ficar:", opcoes: ["Menor que a atmosférica", "Maior que a atmosférica", "Igual à pressão arterial", "Igual à pressão oncótica"], correta: 0, dica: "O fluxo vai do maior para o menor potencial de pressão.", explicacao: "A expansão torácica deixa a pressão alveolar subatmosférica." },
     { tipo: "multipla", pergunta: "No exercício intenso a curva da Hb desloca-se à direita porque:", opcoes: ["Sobem temperatura, CO₂ e [H⁺]", "Falta ferro", "O pH sobe e prende o O₂", "A ventilação some"], correta: 0, dica: "Músculo quente e ácido pede descarga de O₂.", explicacao: "Temperatura, CO₂ e acidose favorecem a cessão de O₂." }
   ],
   integracao: [

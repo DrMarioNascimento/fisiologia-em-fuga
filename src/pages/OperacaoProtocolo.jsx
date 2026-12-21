@@ -98,7 +98,7 @@ function Puzzle({ puzzle, onResolver, onTentativa }) {
 export default function OperacaoProtocolo() {
   const { cursoId = "ef" } = useParams();
   const curso = cursos.find((item) => item.id === cursoId) || cursos[0];
-  const tutorHref = urlDoTutor(curso.id, "protocolo-eferente", origemDaRota().get("origem"));
+  const tutorHref = urlDoTutor(curso.id, "integracao", origemDaRota().get("origem"));
   const temas = temasPorCurso[curso.id] || [];
   const imagemSala = `${import.meta.env.BASE_URL}salas/${salaProtocolo.imagem}`;
   const [temasEscolhidos, setTemasEscolhidos] = useState([]);
