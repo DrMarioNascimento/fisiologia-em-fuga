@@ -200,7 +200,7 @@ export default function OperacaoProtocolo() {
         <div className="relative z-10 max-w-2xl mx-auto px-6 py-10 min-h-[100svh] flex flex-col justify-center text-center">
           <div className="protocolo-win-art mb-3">🏅<Unlock className="w-12 h-12" />🧬</div>
           <h1 className="font-display text-3xl font-light mb-2">Via eferente liberada!</h1>
-          <p className="text-amber-200 font-semibold text-lg">Você está preparado para a avaliação!</p>
+          <p className="text-amber-200 font-semibold text-lg">A avaliação já não assusta!</p>
           <p className="text-stone-300 text-sm mt-2 mb-6">O acidente foi revertido. A chave eferente devolveu o tamanho e o raciocínio.</p>
           <div className="room-glass rounded-2xl border border-amber-500/40 p-6 mb-6">
             <p className="text-xs text-stone-400 mb-1">Tempo utilizado</p>
@@ -223,7 +223,7 @@ export default function OperacaoProtocolo() {
       <div className="escape-app escape-scene escape-scene--timeout text-stone-100 flex items-center justify-center px-6" style={{ "--room-image": `url("${imagemSala}")` }}>
         <div className="room-glass relative z-10 w-full max-w-md rounded-3xl border border-rose-300/40 p-7 text-center">
           <Lock className="w-12 h-12 mx-auto text-amber-300 mb-3" />
-          <h1 className="font-display text-3xl font-light mb-3">Você ficou preso no corpo</h1>
+          <h1 className="font-display text-3xl font-light mb-3">O corpo prendeu você</h1>
           <p className="text-stone-200 mb-6">O tempo acabou. Estude os simuladores das vias escolhidas e tente outra vez.</p>
           <button onClick={reiniciar} className="escape-btn escape-btn--primary w-full px-6 py-3 font-semibold"><KeyRound className="w-4 h-4" /> Tentar novamente</button>
         </div>

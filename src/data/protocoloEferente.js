@@ -24,7 +24,7 @@ export const salaProtocolo = {
   operacao: true,
   eixo: "Revisão livre pelos simuladores do curso",
   titulo: "Operação Protocolo Eferente",
-  cenario: "Um acidente no laboratório de fisiologia reduziu você a um tamanho minúsculo. Você será introduzido pela via aferente e só reverte o acidente se escapar pela via eferente — pronto para a avaliação.",
+  cenario: "Um acidente no laboratório de fisiologia reduziu você a um tamanho minúsculo. A entrada é pela via aferente, e o acidente só se reverte se você escapar pela via eferente, com o conteúdo em dia para a avaliação.",
   puzzles: []
 };
 
