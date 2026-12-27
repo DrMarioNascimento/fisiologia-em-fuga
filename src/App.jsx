@@ -30,7 +30,7 @@ export default function App() {
         <footer className="px-4 py-3 text-center text-[11px] leading-relaxed text-stone-400">
           © Prof. Mário César Nascimento, PhD · Fisiologia Interativa
           <br />
-          <a href="https://www.drmarionascimento.com.br/" className="inline-block py-2 text-stone-300 underline-offset-4 hover:underline">← Universo do Prof. Mário</a>
+          <a href="https://drmarionascimento.com.br/" className="inline-block py-2 text-stone-300 underline-offset-4 hover:underline">← Universo do Prof. Mário</a>
         </footer>
       </div>
     </>
